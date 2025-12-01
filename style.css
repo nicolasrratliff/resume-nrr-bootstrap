@@ -1,0 +1,88 @@
+/* ADD YOUR CUSTOM CSS TO THIS FILE BELOW */
+
+/* Palette:  
+    122e57 (dark blue)
+    758faf (light blue)
+    c63939 (red)
+*/
+
+.row:not(footer) {margin-bottom: 1em
+}
+
+hr {width: 80%; margin: 4em auto;}
+
+.container{
+ scroll-margin-top: 150px;}
+
+
+
+.nav-pills { /* --bs-nav-pills-border-radius: var(--bs-border-radius); */ /* --bs-nav-pills-link-active-color: #fff; */ --bs-nav-pills-link-active-bg: #122e57; }
+
+.nav-link {
+    display: block;
+    padding: var(--bs-nav-link-padding-y) var(--bs-nav-link-padding-x);
+    font-size: var(--bs-nav-link-font-size);
+    font-weight: var(--bs-nav-link-font-weight);
+    color: #122e57;
+
+    --bs-nav-link-hover-color: #c63939;}
+
+nav {
+background-color: rgb(243, 245, 255);}
+
+img {
+    image-rendering: pixelated; width: 75%; height: auto; padding-top: .5em; }
+
+h1:not(.modal-title.fs-5) {
+    font-family: "Tangerine-bold", cursive;font-size: 8vw; color: #c63939; padding-top: .25em; font-weight: bold; text-align: center;}
+
+.modal-title.fs-5 {
+    color:#c63939;}
+
+ .epic-word {
+    font-weight: bold;}
+
+
+.erm-you-didnt-see-that-word {text-decoration:line-through;}
+
+.red-bold {font-weight: bold; color:#c63939;
+
+}
+
+header, footer {
+    background-color: #122e57;}
+
+h2 {font-family: "PT Sans Narrow", sans-serif; color: #c63939; font-weight: bold;}
+ul, p {font-family: "PT Sans Narrow", sans-serif; font-size: 120%; letter-spacing: -0.03em;}
+
+.accordion-button {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: var(--bs-accordion-btn-padding-y) var(--bs-accordion-btn-padding-x);
+    font-size: 1rem;
+    color: #ffffff;
+    text-align: left;
+    background-color: #758faf;
+    border: 0;
+    border-radius: 0;
+    overflow-anchor: none;
+    transition: var(--bs-accordion-transition);
+    font-size: 55%
+}
+
+.accordion {
+    --bs-accordion-color: var(--bs-body-color);
+    --bs-accordion-bg: rgb(245, 247, 252);}
+
+a:link {color:#122e57;}
+a:hover, a:active {color:#c63939;}
+
+a {color:#122e57} /* I dont know why I had color the link  as "a" since I did it above as a:link, but it works this way and validates, so I think it's fine \_ovo_/ */
+
+#footer {margin-top: 10em; color: white}
+
+p {text-align: justify;}
+
+body{background-color: rgb(245, 247, 252);}
